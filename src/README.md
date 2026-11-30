@@ -8,7 +8,6 @@ A local Linux desktop application for creating, importing, inspecting, and manag
 
 To install the package from [PyPI](https://pypi.org/project/desktop_venv_manager/), follow the instructions below:
 
-
 ### With pip
 
 ```bash
@@ -20,6 +19,8 @@ Execute `which desktop-venv-manager` to see where it was installed, probably in 
 ### With pipx (recommended for desktop applications)
 
 ```bash
+py -m pip install --user pipx
+py -m pipx ensurepath
 pipx install desktop_venv_manager
 ```
 
